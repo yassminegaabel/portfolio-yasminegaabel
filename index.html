@@ -4,46 +4,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yassmine Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <div>
+        <div class="logo">
             <span>YASSMINE.DEV</span>
         </div>
         <nav>
-            <div><a href="#">Home</a></div>
-            <div><a href="#">Skills</a></div>
-            <div><a href="#">Project</a></div>
-            <div><a href="#">Contact</a></div>
-
+            <a href="#Home">Home</a>
+            <a href="#Skills">Skills</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <section>
-        <div>
+    <section id="Home" class="home-section">
+        <div class="text">
+            <h1>Hi, I am <span>Yassmine Gaabel</span><br>I build responsive and modern websites</h1>
+            <button>Hire me</button>
+            <button>Download CV</button>
+        </div>
+        <div class="image">
             <img src="img.jpg" alt="Photo de Yassmine">
         </div>
+    </section>
 
-        <div>
-            <h1>H, I am Yassmine Gaabel 
-                I build responsive and modern websites
-            </h1>
-            <button>Hire me</button>
-            <button> Download CV </button>
+    <section id="Skills" class="skills-section">
+        <div class="image">
+            <img src="img2.jpg" alt="Photo de Yassmine">
         </div>
-        <div> 
-            <img src="img2.jpg" alt="Photo de Yassmine"> 
-        </div>
-
-        <div>
-             <p>
-                I am a front-end developer with a passion for creating beautiful and functional websites. 
-                With a strong foundation in HTML, CSS, and JavaScript, I specialize in building responsive and user-friendly web applications.
-                I am dedicated to staying up-to-date with the latest web development trends and technologies to ensure that my projects are always cutting-edge.
+        <div class="text">
+            <h1>Skills:</h1>
+            <p>
+                My skills include a solid understanding of <b>HTML</b>, <b>CSS</b>, and <b>JavaScript</b>, 
+                which allow me to build clean, responsive, and dynamic user interfaces.  
+                I also have experience with frameworks such as <b>Bootstrap</b> and <b>Angular</b> to speed up development 
+                and ensure consistency across projects.  
+                In addition, I’m familiar with version control tools like <b>Git & GitHub</b>, 
+                and I constantly work on improving my design sense using <b>Figma</b> and modern UI/UX principles.
             </p>
         </div>
+    </section>
 
-        <div>
+    <section id="contact" class="contact-section">
+        <h1>Contact Me:</h1>
+        <div class="links">
             <a href="https://www.linkedin.com/in/yassmine-gaabel-4b5b03345/">LinkedIn</a>
             <a href="https://www.instagram.com/minamina___2024?igsh=MnA3bWVtOHlueHhv">Instagram</a>
             <a href="https://github.com/yassminegaabel">Github</a>
